@@ -46,10 +46,11 @@
 
 ## Instalación
 
-Se hace **una sola vez** y hay dos caminos:
+Se hace **una sola vez** y hay tres caminos:
 
 | | Camino | Qué necesitas |
 |---|---|---|
+| 📲 | **App para Android** (`XuperMH Instalador`) | El celular en el mismo Wi-Fi que el TV · **[⬇️ descargar XuperMH-Instalador.apk](https://github.com/xuperaaronmh/xupermh/releases/latest/download/XuperMH-Instalador.apk)** |
 | 📱 | **Celular Android** con Termux | El celular en el mismo Wi-Fi que el TV · [instalador para Termux](instalar-termux.sh) |
 | 💻 | **PC con Windows 10/11** | La PC en el mismo Wi-Fi que el TV · **[⬇️ descargar el instalador para PC (.zip)](https://github.com/xuperaaronmh/xupermh/releases/latest/download/XuperMH-Instalador-PC.zip)** |
 
