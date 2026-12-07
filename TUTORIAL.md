@@ -94,7 +94,11 @@ La próxima vez que lo necesites, basta con abrir Termux y escribir `bash instal
 
 ### Camino C · App "XuperMH Instalador" para Android
 
-*En preparación.* Será una app con un solo botón: escribes la clave y listo. Cuando salga, aparecerá en esta guía.
+1. Descarga **[⬇️ XuperMH-Instalador.apk](https://github.com/xuperaaronmh/xupermh/releases/latest/download/XuperMH-Instalador.apk)** e instálalo en tu celular Android (acepta "Instalar apps desconocidas" si Android lo pide).
+2. Conecta el celular al **mismo Wi-Fi** que el TV y abre **XuperMH Instalador**.
+3. Toca tu televisor en la lista (o escribe su IP manual si no aparece).
+4. Escribe la **Passphrase** de 6 caracteres que muestra **Developer Mode** en el TV y pulsa **Instalar XuperMH**.
+5. La app descarga la última versión, verifica su firma digital y la instala automáticamente. Al terminar, pulsa **Abrir en el televisor**.
 
 ---
 
